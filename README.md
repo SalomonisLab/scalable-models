@@ -5,7 +5,7 @@ compare versions, then select the variant appropriate for your analysis.
 
 | Modality | Available versions | Current defaults |
 | --- | --- | --- |
-| [rna2lipid](models/rna2lipid/README.md) | v1.0, v1.1 | Lung **v1.1**; AML **v1.0** |
+| [rna2lipid](models/rna2lipid/README.md) | v1.0, v1.1, v1.3 | Lung **v1.3**; AML **v1.0** |
 | [rna2metabolite](models/rna2metabolite/README.md) | v1.0, v1.1 | AML **v1.1** |
 | [rna2adt](models/rna2adt/README.md) | v1.0 | Human bone marrow, human lung, mouse **v1.0** |
 | [rna2grn](models/rna2grn/README.md) | v1.0 | Leukemia and lung **v1.0** |
@@ -18,6 +18,8 @@ models/
       lung/           # previous lung model
       aml/            # current AML model
     v1.1/
+      lung/           # historical lung model
+    v1.3/
       lung/           # current lung model
   rna2metabolite/
     v1.0/aml/         # previous AML model
@@ -65,4 +67,4 @@ proposed version and tissue/species, with complete source, method and evaluation
 See [detailed provenance and default history](docs/PROVENANCE.md),
 [validation](VALIDATION.md), and [default history](default_history.json).
 
-This repository and its model release assets are private to SalomonisLab.
+The model registry and its published release assets are available through this repository.

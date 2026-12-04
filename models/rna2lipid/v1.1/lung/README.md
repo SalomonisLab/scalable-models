@@ -1,6 +1,6 @@
 # rna2lipid/lung/v1.1
 
-Status: observed-default.
+Status: historical.
 
 Recorded method, training scope and authorization are in [model.json](model.json).
 

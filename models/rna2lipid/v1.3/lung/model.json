@@ -1,0 +1,71 @@
+{
+  "RNA_input_scale": "log2(CPM + 1)",
+  "analysis_model_version_id": "rna2lipid:sha256:d6a8d408221adf6693e656c423cce5e0a96a91835ea2940a0af75c95c2ffe8da",
+  "artifact_paths": {
+    "bundle": "components/rna2lipid/rna2lipid_hs_lung_CPM_lipid_share_v1_3_20261203_bundle.pkl"
+  },
+  "artifacts": {
+    "bundle": {
+      "bytes": 1970470,
+      "filename": "rna2lipid_hs_lung_CPM_lipid_share_v1_3_20261203_bundle.pkl",
+      "release_asset_name": "rna2lipid_hs_lung_CPM_lipid_share_v1_3_20261203_bundle.pkl",
+      "repository_path": "artifacts/sha256/c114a21fb44aca5f0efa88ff75fc771a67889dfcfa8ed2e409b53daaa2735bce/rna2lipid_hs_lung_CPM_lipid_share_v1_3_20261203_bundle.pkl",
+      "sha256": "c114a21fb44aca5f0efa88ff75fc771a67889dfcfa8ed2e409b53daaa2735bce",
+      "url": "https://github.com/SalomonisLab/scalable-models/releases/download/rna2lipid-v1.3/rna2lipid_hs_lung_CPM_lipid_share_v1_3_20261203_bundle.pkl"
+    }
+  },
+  "component": "rna2lipid",
+  "declared_method": {
+    "RNA_input_scale": "log2(CPM + 1)",
+    "RNA_inputs": 1300,
+    "delivered_expression": "log2(1 + lipid share per 10000 over all 202 predicted lipids)",
+    "estimator": "One ElasticNetCV estimator per lipid",
+    "excluded_relative_to_original": [
+      "CCL3",
+      "GPX1",
+      "JMJD7-PLA2G4B"
+    ],
+    "full_fit_observed_target_RMSE": 0.31982971335936355,
+    "lipid_outputs": 202,
+    "parent_artifact_sha256": "775c1f66e7d44ef932a6ddf360136f638657f6c2d1beb46f3d6c82ccb3a68625",
+    "refit_held_out_RMSE": 0.9458633312496568,
+    "released_model_sha256": "c114a21fb44aca5f0efa88ff75fc771a67889dfcfa8ed2e409b53daaa2735bce",
+    "target_scale": "native_relative_log2",
+    "training_profiles": 45,
+    "updated_lipid_equations": [
+      "PC(20:4/P-18:1)",
+      "TG(14:0/16:0/16:0)"
+    ]
+  },
+  "inference_code_sha256": {
+    "components:rna2lipid:api.py": "8b8a0b6fa5936afe36c8ba46f2270716b42059f206e7549bd91daa6fbc09eea3",
+    "components:rna2lipid:output_scale.py": "e11d93f4e6d46fa0cb50a267f631b8782eca8d8cdcffe1b77416922137fa6741",
+    "components:rna2lipid:release.py": "c30e9e9583ebcd0996ea1afd1bd2cbc71e0744760e3f5f7cb682bc6374c79f9e"
+  },
+  "inference_version_id": "sha256:57455aa56caa05b3b6aa20aa397c474566a63dc7dd75e28a9810414a28f1f5b0",
+  "intended_use": "Default lung model for scALABLE and CellRef2",
+  "model_display_id": "rna2lipid/lung/v1.3",
+  "model_modality": "rna2lipid",
+  "model_object_class": "lung_single_cell_CPTT",
+  "model_variant": "lung",
+  "model_version": "v1.3",
+  "model_version_id": "rna2lipid:sha256:972de0879c1654b2a59c7bcbc602110b645a1fb6bb71204974a0ba35adad40a3",
+  "name": "rna2lipid_hs_lung_CPM_lipid_share_v1_3_20261203_bundle.pkl",
+  "registry_path": "models/rna2lipid/v1.3/lung/model.json",
+  "release_evidence": {
+    "manifest": "models/rna2lipid/v1.3/lung/release.json",
+    "manifest_sha256": "00ce8ca8b227927b6806573b4c45446afdea01e3bdd712f137685d2f3c681b7f",
+    "scope": "Approved existing fit; RNA input and lipid output scales and independent validation are documented."
+  },
+  "runtime_versions": {
+    "altanalyze3": "0.1.3",
+    "anndata": "0.10.9",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.3.2",
+    "scipy": "1.14.1"
+  },
+  "status": "observed-default",
+  "trained_at": "2026-12-03",
+  "training_provenance_status": "verified-source-and-pinned-method"
+}

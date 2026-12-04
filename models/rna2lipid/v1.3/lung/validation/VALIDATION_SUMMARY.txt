@@ -1,0 +1,38 @@
+Targeted atlas-compatible lipid model validation passed.
+
+Candidate SHA-256: c114a21fb44aca5f0efa88ff75fc771a67889dfcfa8ed2e409b53daaa2735bce
+Atlas coverage: all 1,300 eligible RNA features present in five real/public
+feature dictionaries and each of nine source study groups. Zero or statistical
+fills are unnecessary for the two formerly unavailable model predictors.
+The final fit retains all 45 profiles and all 202 MS-derived lipid targets.
+
+Updated equations: PC(20:4/P-18:1), which selected the existing ADH7 predictor,
+and TG(14:0/16:0/16:0), which selected no new active predictor. The other
+200 fitted functions are preserved and yield bit-identical native atlas values.
+Each donor-holdout fold follows the same rule independently.
+
+RMSE (native log2 units, candidate / deployed parent)
+  Nine donor holdouts, 9,065 observed targets: 0.945863331 / 0.945637235
+  Final training fit, 9,065 observed targets:   0.319829713 / 0.319813970
+  Final training fit, all 9,090 entries:       0.320270863 / 0.320255185
+Bulk IPF direction agreement with measured lipidomics: 80/134 for each.
+The previously established threshold screen gave 47/65 for each.
+
+All 118 registry jobs and 230 archived contexts reran without any changed
+replicate roster or case/control count. In total: 8,748 test contexts and
+1,767,096 lipid tests. AT2-prolif Natri case/control ratios were independently
+reproduced from the final atlas profile matrices:
+  PB: 74 significant lipids, all shared with parent.
+      PC(18:2/18:3): log2FC -2.360526, IPF/healthy ratio 0.194720
+      TG(22:4/22:4/22:4): log2FC +5.648186, IPF/healthy ratio 50.150290
+  MC: 177 significant lipids, all shared with parent.
+      PC(14:0/16:1): log2FC -1.970683, IPF/healthy ratio 0.255132
+      CE(20:2): log2FC +4.552837, IPF/healthy ratio 23.471487
+
+The full-panel alternative produced an unrelated CE(18:2) shift of
+34.273865 native pseudobulk log2 units when its top-correlation shortlist
+changed from 100 to 50 genes and its chosen penalty decreased. The selected
+targeted candidate preserves that equation and the other 199 independent
+equations. The largest real-pseudobulk native shift is 0.491391 log2 units.
+This fix addresses feature availability. Pre-existing extremes from the
+parent model still require biological interpretation and domain review.
